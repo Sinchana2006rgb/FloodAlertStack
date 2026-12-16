@@ -1,0 +1,27 @@
+===== FLOOD ALERT SENSOR SYSTEM =====
+
+1. Add Sensor Reading
+2. Remove Latest Reading
+3. Display Readings
+4. Exit
+
+Enter your choice: 1
+Enter water level in cm: 120
+Sensor reading added: 120 cm
+
+Enter your choice: 1
+Enter water level in cm: 150
+Sensor reading added: 150 cm
+
+Enter your choice: 1
+Enter water level in cm: 180
+
+Stack capacity increased to 4
+Sensor reading added: 180 cm
+
+Enter your choice: 3
+
+Recent sensor readings:
+180 cm
+150 cm
+120 cm
